@@ -1,5 +1,7 @@
 # PN candidates in M31 from HST broad-band images
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25087405.svg)](https://doi.org/10.5281/zenodo.25087405)
+
 Code and trained models for the search for planetary nebula (PN) candidates in the
 *HST* PHAT and PHAST mosaics of M31 with an ensemble of Faster R-CNN detectors.
 
@@ -9,7 +11,8 @@ Code and trained models for the search for planetary nebula (PN) candidates in t
 
 The paper describes the data, the method and the results. This repository holds
 the code of each stage, the trained weights of the four detectors and the
-candidate list of the paper. Each release is archived on Zenodo.
+candidate list of the paper. Each release is archived on Zenodo,
+[doi:10.5281/zenodo.25087405](https://doi.org/10.5281/zenodo.25087405).
 
 The weights are stored in parts below the GitHub file size limit. Join them once
 after cloning (Python only, no other package needed):
@@ -125,7 +128,8 @@ SciPy 1.18 and Astropy 8.0.
 ## Citation
 
 If you use this code, the weights or the candidate list, please cite the paper
-([arXiv:2610.24554](https://arxiv.org/abs/2610.24554)).
+([arXiv:2610.24554](https://arxiv.org/abs/2610.24554)) and the Zenodo record
+([doi:10.5281/zenodo.25087405](https://doi.org/10.5281/zenodo.25087405)).
 
 ## License
 

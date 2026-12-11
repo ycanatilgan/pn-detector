@@ -4,6 +4,7 @@ title: "pn-detector: planetary nebula detection in HST broad-band images"
 type: software
 version: 1.0.0
 license: MIT
+doi: "10.5281/zenodo.25087405"
 repository-code: "https://github.com/ycanatilgan/pn-detector"
 abstract: >-
   Code, trained weights and candidate list of a search for planetary nebula
