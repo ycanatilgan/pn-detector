@@ -8,9 +8,15 @@ Code and trained models for the search for planetary nebula (PN) candidates in t
 > [arXiv:2610.24554](https://arxiv.org/abs/2610.24554)
 
 The paper describes the data, the method and the results. This repository holds
-the code of each stage. The weights of the four detectors and the candidate list
-of the paper are on Zenodo,
-[doi:10.5281/zenodo.23435096](https://doi.org/10.5281/zenodo.23435096).
+the code of each stage, the trained weights of the four detectors and the
+candidate list of the paper. Each release is archived on Zenodo.
+
+The weights are stored in parts below the GitHub file size limit. Join them once
+after cloning (Python only, no other package needed):
+
+```bash
+python weights/join_weights.py
+```
 
 ## Contents
 
@@ -27,7 +33,9 @@ pndet/                 library used by all stages
 configs/members/       the four ensemble members
 scripts/               the pipeline, stage by stage (see below)
 data/                  small input tables (see data/README.md)
-weights/               trained weights (from Zenodo, see weights/README.md)
+weights/               trained weights of the four members (see weights/README.md)
+candidates/            the 400 highest-ranked candidates of the paper
+                       (table and HST cutouts, see candidates/README.txt)
 ```
 
 ## The ensemble
@@ -69,6 +77,7 @@ working directory.
 
 ```bash
 pip install -r requirements.txt
+python weights/join_weights.py
 export PN_MOSAIC_DIR=/path/to/mosaics
 python scripts/b1_build_uv_index.py --uv-dir /path/to/uv_visits
 python scripts/e1_survey_scan.py --checkpoints weights/*.pth --out survey
@@ -115,9 +124,10 @@ SciPy 1.18 and Astropy 8.0.
 
 ## Citation
 
-If you use this code or the weights, please cite the paper
+If you use this code, the weights or the candidate list, please cite the paper
 ([arXiv:2610.24554](https://arxiv.org/abs/2610.24554)).
 
 ## License
 
-MIT, see `LICENSE`.
+The code is under the MIT license (`LICENSE`). The weights and the candidate
+list are under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).

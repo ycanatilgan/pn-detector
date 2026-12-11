@@ -13,11 +13,8 @@ venv/
 data/patches/
 data/simbad_cache/
 
-# Weights are distributed through Zenodo, not git.
-*.pth
-*.pt
-weights/*
-!weights/README.md
+# The weights are stored as parts (weights/*.part*); the joined files are not tracked.
+weights/*.pth
 
 # Outputs of the pipeline
 runs/

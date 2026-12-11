@@ -5,6 +5,17 @@ type: software
 version: 1.0.0
 license: MIT
 repository-code: "https://github.com/ycanatilgan/pn-detector"
+abstract: >-
+  Code, trained weights and candidate list of a search for planetary nebula
+  candidates in the HST PHAT and PHAST mosaics of M31 with an ensemble of four
+  Faster R-CNN detectors. The code is under the MIT license; the weights and the
+  candidate list are under CC BY 4.0.
+keywords:
+  - planetary nebulae
+  - M31
+  - Hubble Space Telescope
+  - object detection
+  - Faster R-CNN
 authors:
   - given-names: "Yiğit Can"
     family-names: "Atılgan"

@@ -1,0 +1,2 @@
+weights/*.part* binary
+candidates/* -text

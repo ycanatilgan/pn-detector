@@ -1,0 +1,401 @@
+Rank,RAdeg,DEdeg,PNscore,Nmem,SIMBADtype,SIMBADname,MatchType,MatchSep,CRcheck,Nexp,OIII,m5007,m5007lim,Class,StarMatch,XrayMatch
+1,11.596991,41.786067,99.1,4,PN?,[MMD2006] 3268,,,real,2.0,detected,21.81,,known_SIMBAD,0,0
+2,11.306381,41.401301,98.7,4,EmO,MLA 1124,,,real,2.0,detected,22.47,,known_SIMBAD,0,0
+3,11.026863,41.534183,98.4,4,EmO,MLA 920,,,real,2.0,detected,20.95,,known_SIMBAD,0,0
+4,10.362547,40.968415,98.1,4,,,,,real,3.0,detected,20.58,,known_literature,1,0
+5,10.914796,41.535964,97.8,4,HII,[AMB2011] HII 2314,,,real,4.0,not_covered,,,known_SIMBAD,0,0
+6,11.035955,41.728759,97.7,4,EmO,MLA 925,,,real,2.0,detected,22.33,,known_SIMBAD,0,0
+7,11.443994,41.935813,97.5,4,HII,[WB92a] 869,,,real,2.0,detected,22.67,,known_SIMBAD,0,0
+8,10.308169,40.78159,97.3,4,EmO,MLA 324,,,real,3.0,detected,20.71,,known_SIMBAD,0,0
+9,11.393582,41.561246,97.2,4,EmO,MLA 1164,,,real,2.0,detected,20.13,,known_SIMBAD,0,0
+10,11.725966,42.137601,97.1,4,EmO,[AMB2011] 403,,,real,2.0,not_covered,,,known_SIMBAD,0,0
+11,11.679066,42.254424,97.0,4,EmO,MLA 1268,,,real_other_band,,detected,22.64,,known_SIMBAD,0,0
+12,11.456704,41.900585,97.0,4,EmO,MLA 1200,,,real,2.0,detected,22.22,,known_SIMBAD,0,0
+13,11.251679,41.654098,97.0,4,EmO,MLA 1094,,,real,2.0,detected,20.72,,known_SIMBAD,0,0
+14,11.620156,42.052817,96.9,4,PN,[MMD2006] 161,,,not_testable,2.0,detected,23.61,,known_SIMBAD,0,0
+15,11.679937,42.080646,96.6,4,,,,,real,2.0,not_detected,,25.06,unknown,0,0
+16,10.985461,41.635913,96.5,4,EmO,MLA 886,,,real,2.0,detected,22.07,,known_SIMBAD,0,0
+17,11.370518,41.604002,96.3,4,EmO,MLA 1155,,,real,2.0,not_covered,,,known_SIMBAD,0,0
+18,10.441752,41.037942,96.1,4,EmO,MLA 404,,,real,3.0,detected,22.35,,known_SIMBAD,0,0
+19,10.984315,41.370501,96.1,4,EmO,MLA 885,,,real,4.0,detected,20.59,,known_SIMBAD,0,0
+20,11.301617,41.655672,96.0,4,EmO,MLA 1119,,,real,4.0,detected,20.41,,known_SIMBAD,0,0
+21,11.359116,41.579535,95.9,4,EmO,MLA 1149,,,real,2.0,detected,21.29,,known_SIMBAD,0,0
+22,11.361339,41.680083,95.9,4,PN?,[MMD2006] 454,,,real_other_band,2.0,detected,23.05,,known_SIMBAD,0,0
+23,10.73023,40.992514,95.9,4,EmO,MLA 627,,,real,3.0,detected,22.52,,known_SIMBAD,0,0
+24,11.53097,42.110488,95.6,4,EmO,[AMB2011] 384,,,real,2.0,detected,22.29,,known_SIMBAD,0,0
+25,11.462817,41.58825,95.4,4,EmO,MLA 1204,,,real,2.0,detected,20.36,,known_SIMBAD,0,0
+26,11.211128,41.792622,95.1,4,EmO,MLA 1061,,,real,2.0,detected,22.28,,known_SIMBAD,0,0
+27,10.613288,41.242825,94.7,4,,,,,real,2.0,detected,20.32,,known_literature,1,1
+28,11.06295,41.54123,94.6,4,EmO,[AMB2011] 318,,,real,2.0,detected,22.66,,known_SIMBAD,0,0
+29,10.691059,41.39275,94.6,4,,,PN,1.1,real,2.0,detected,21.71,,known_literature,1,0
+30,10.426678,40.826577,94.5,4,EmO,MLA 391,,,real,3.0,detected,21.28,,known_SIMBAD,0,0
+31,11.476279,41.748333,94.5,4,PN?,[MMD2006] 506,,,real,2.0,detected,23.04,,known_SIMBAD,0,0
+32,10.822777,41.488013,94.5,4,EmO,Ford M 31 258,,,real,4.0,detected,21.59,,known_SIMBAD,0,0
+33,11.009165,41.380785,94.5,4,EmO,MLA 905,,,real,4.0,detected,22.08,,known_SIMBAD,0,0
+34,11.748073,42.130083,94.5,4,EmO,MLA 1284,,,real_other_band,,not_covered,,,known_SIMBAD,0,0
+35,10.500583,41.154687,94.5,4,EmO,MLA 433,,,real,4.0,detected,22.06,,known_SIMBAD,0,0
+36,11.089619,41.668229,94.3,4,EmO,[AMB2011] 326,,,real,2.0,detected,22.56,,known_SIMBAD,0,0
+37,10.028312,40.645536,94.2,4,EmO,MLA 172,,,real,3.0,detected,21.88,,known_SIMBAD,0,0
+38,10.715957,41.204047,93.9,4,,,EmO,1.0,real,3.0,detected,20.51,,known_literature,1,0
+39,11.338021,41.557838,93.6,4,EmO,MLA 1137,,,real,2.0,detected,21.47,,known_SIMBAD,0,0
+40,10.436112,40.803093,93.6,4,PN,MLA 398,,,real,3.0,detected,22.44,,known_SIMBAD,0,0
+41,10.72695,40.980434,93.5,4,EmO,MLA 624,,,real,3.0,detected,21.31,,known_SIMBAD,0,0
+42,10.852291,41.367788,93.5,4,,,EmO,0.6,real,2.0,detected,21.98,,known_literature,0,0
+43,10.183858,40.615099,93.5,4,EmO,MLA 254,,,real,3.0,detected,21.67,,known_SIMBAD,0,0
+44,10.741064,41.21199,93.4,4,,,PN?,0.7,real_other_band,2.0,detected,21.18,,known_literature,1,0
+45,11.165188,41.428062,93.4,4,HII,[AMB2011] HII 3091,,,real,2.0,not_covered,,,known_SIMBAD,0,0
+46,10.374845,40.896813,93.2,4,HII,[AMB2011] HII 1294,,,real,4.0,detected,21.76,,known_SIMBAD,0,0
+47,11.351668,41.726328,93.0,4,EmO,MLA 1145,,,real,2.0,not_covered,,,known_SIMBAD,0,0
+48,11.019301,41.575681,93.0,4,EmO,MLA 913,,,real,2.0,detected,20.77,,known_SIMBAD,0,0
+49,10.787987,41.230946,92.7,4,PN?,[MMD2006] 1243,,,real_other_band,5.0,detected,22.8,,known_SIMBAD,0,0
+50,10.862237,41.472367,92.7,4,EmO,MLA 782,,,real,4.0,detected,20.76,,known_SIMBAD,0,0
+51,10.501078,41.100825,92.3,4,HII,[AMB2011] HII 1492,,,real,2.0,detected,21.99,,known_SIMBAD,0,0
+52,11.043389,41.404944,92.2,4,EmO,MLA 935,,,real,2.0,detected,20.87,,known_SIMBAD,0,0
+53,10.450315,41.09883,92.2,4,EmO,MLA 409,,,not_testable,1.0,detected,23.17,,known_SIMBAD,0,0
+54,10.277098,40.670038,91.9,4,,,,,real,3.0,not_detected,,24.89,unknown,0,0
+55,10.509167,41.153181,91.8,4,,,PN?,1.2,undecided,4.0,detected,23.09,,known_literature,0,0
+56,9.993297,40.699716,91.7,4,EmO,MLA 160,,,real,3.0,detected,22.25,,known_SIMBAD,0,0
+57,10.731518,41.375965,91.4,4,HII,[AMB2011] HII 1853,,,real,4.0,detected,21.56,,known_SIMBAD,0,0
+58,11.045771,41.529585,91.4,4,,,HII,0.9,real,2.0,detected,22.24,,known_literature,0,0
+59,11.039857,41.537399,91.4,4,HII,[AMB2011] HII 2657,,,real,2.0,detected,21.97,,known_SIMBAD,0,0
+60,11.389681,41.748269,91.2,4,,,PN?,0.8,real_other_band,2.0,detected,23.38,,known_literature,0,0
+61,11.099579,41.438343,91.0,4,EmO,MLA 982,,,real,2.0,detected,21.43,,known_SIMBAD,0,0
+62,11.055975,41.418306,90.9,4,EmO,MLA 950,,,real,4.0,detected,21.96,,known_SIMBAD,0,0
+63,10.660128,41.322605,90.9,4,,,,,real,5.0,detected,20.79,,known_literature,1,0
+64,11.036445,41.659292,90.9,4,EmO,MLA 926,,,real,2.0,detected,22.02,,known_SIMBAD,0,0
+65,10.525777,40.880716,90.7,4,EmO,[AMB2011] 171,,,real_other_band,1.0,detected,23.08,,known_SIMBAD,0,0
+66,10.468966,40.986828,90.6,4,,,,,real,4.0,not_detected,,24.9,unknown,0,0
+67,10.169586,40.67374,90.4,4,EmO,MLA 250,,,real,5.0,detected,21.08,,known_SIMBAD,0,0
+68,10.529413,41.062458,90.2,4,HII,[AMB2011] HII 1524,,,real,2.0,detected,21.68,,known_SIMBAD,0,0
+69,11.419838,41.854427,90.1,4,EmO,MLA 1179,,,real,2.0,detected,22.08,,known_SIMBAD,0,0
+70,10.662397,41.354528,90.0,4,,,EmO,1.2,real,4.0,detected,21.47,,known_literature,0,0
+71,10.829465,41.252615,89.9,4,HII,[AMB2011] HII 2081,,,real,4.0,detected,21.1,,known_SIMBAD,0,0
+72,10.278715,40.899405,89.9,4,HII,[AMB2011] HII 1113,,,real,3.0,detected,22.32,,known_SIMBAD,0,0
+73,10.731817,41.061346,89.9,4,PN?,[AMB2011] 223,,,real,3.0,detected,21.87,,known_SIMBAD,0,0
+74,11.056872,41.392209,89.7,4,PN?,[MMD2006] 985,,,real,2.0,detected,22.98,,known_SIMBAD,0,0
+75,10.12111,40.835063,89.5,4,EmO,MLA 224,,,real,3.0,detected,21.03,,known_SIMBAD,0,0
+76,10.667457,41.317409,89.4,4,,,,,real_other_band,2.0,detected,22.54,,known_literature,1,0
+77,10.783129,41.479184,89.3,4,EmO,Ford M 31 256,,,real,2.0,detected,20.95,,known_SIMBAD,0,0
+78,10.719985,41.16074,89.3,4,EmO,Ford M 31 161,,,real,3.0,detected,20.98,,known_SIMBAD,0,0
+79,10.955628,41.591994,89.1,4,HII,[AMB2011] HII 2434,,,real,2.0,detected,22.96,,known_SIMBAD,0,0
+80,10.902026,41.597106,89.1,4,HII,[AMB2011] HII 2283,,,real,2.0,not_covered,,,known_SIMBAD,0,0
+81,11.302977,42.000152,88.9,4,PN?,[MMD2006] 113,,,not_testable,2.0,detected,23.65,,known_SIMBAD,0,0
+82,11.445307,41.616024,88.9,4,PN?,[MMD2006] 2683,,,real_other_band,2.0,not_covered,,,known_SIMBAD,0,0
+83,10.361534,41.092626,88.8,4,EmO,MLA 361,,,real,4.0,detected,21.37,,known_SIMBAD,0,0
+84,10.235096,40.898264,88.6,4,PN,MLA 286,,,real,3.0,detected,21.52,,known_SIMBAD,0,0
+85,10.60133,41.119745,88.4,4,EmO,MLA 504,,,real,4.0,not_covered,,,known_SIMBAD,0,0
+86,11.134718,41.295951,88.2,4,,,,,real,2.0,detected,22.7,,unknown,0,0
+87,10.843662,41.121893,88.1,4,HII,[AMB2011] HII 2113,,,real,3.0,detected,21.45,,known_SIMBAD,0,0
+88,10.846033,41.261193,88.0,4,PN?,HKPN M31 99,,,real_other_band,4.0,detected,22.11,,known_SIMBAD,0,0
+89,11.609505,42.269649,88.0,4,EmO,[AMB2011] 391,,,not_testable,,detected,23.96,,known_SIMBAD,0,0
+90,11.696147,42.255336,87.9,4,EmO,MLA 1273,,,real_other_band,,detected,21.88,,known_SIMBAD,0,0
+91,10.745013,41.213943,87.9,4,EmO,Ford M 31 169,,,real_other_band,2.0,detected,21.3,,known_SIMBAD,0,0
+92,10.705219,41.078438,87.8,4,,,,,not_testable,2.0,not_detected,,25.17,unknown,0,0
+93,10.85258,41.121074,87.7,4,PN?,[MMD2006] 1692,,,real,3.0,detected,22.66,,known_SIMBAD,0,0
+94,10.62677,41.097712,86.8,4,EmO,MLA 532,,,real,4.0,detected,21.7,,known_SIMBAD,0,0
+95,10.61175,41.121642,86.5,4,EmO,MLA 511,,,real,3.0,not_covered,,,known_SIMBAD,0,0
+96,10.256891,40.7736,86.4,4,PN?,[MMD2006] 1920,,,real,3.0,detected,23.05,,known_SIMBAD,0,0
+97,10.863463,41.163911,86.3,4,PN?,[MMD2006] 3233,,,real_other_band,2.0,detected,23.58,,known_SIMBAD,0,0
+98,10.6511,41.201302,86.3,4,,,EmO,0.8,real_other_band,4.0,detected,22.03,,known_literature,1,0
+99,10.869081,41.262565,86.2,4,HII,[AMB2011] HII 2175,,,real,2.0,detected,21.67,,known_SIMBAD,0,0
+100,11.289785,41.560438,85.9,4,PN,[MMD2006] 726,,,real_other_band,2.0,detected,23.34,,known_SIMBAD,0,0
+101,10.474015,41.025444,85.7,4,EmO,[AMB2011] 160,,,real,3.0,detected,22.47,,known_SIMBAD,0,0
+102,10.7652,41.092582,85.6,4,EmO,MLA 673,,,real,4.0,detected,21.71,,known_SIMBAD,0,0
+103,10.126958,40.810536,85.6,4,EmO,[AMB2011] 69,,,not_testable,1.0,detected,22.3,,known_SIMBAD,0,0
+104,10.720613,41.026309,85.3,4,HII,[AMB2011] HII 1824,,,real,3.0,detected,22.97,,known_SIMBAD,0,0
+105,10.931313,41.515858,85.0,4,EmO,Ford M 31 289,,,real,4.0,detected,21.32,,known_SIMBAD,0,0
+106,11.245229,41.614309,84.9,4,HII,[AMB2011] HII 3279,,,real,2.0,not_covered,,,known_SIMBAD,0,0
+107,10.477631,41.122053,84.9,4,,,,,real,3.0,not_covered,,,unknown,0,0
+108,11.894224,42.139688,84.8,4,PN?,[MMD2006] 2184,,,not_testable,,not_covered,,,known_SIMBAD,0,0
+109,10.3248,40.90986,84.8,4,,,,,not_testable,2.0,not_detected,,23.54,unknown,0,0
+110,10.691409,41.187714,84.8,4,,,,,cosmic,3.0,not_detected,,24.51,unknown,0,1
+111,10.636201,41.32134,84.7,4,,,,,real,4.0,detected,21.64,,known_literature,1,0
+112,10.704194,41.175722,84.6,4,,,PN?,0.7,real_other_band,3.0,detected,23.06,,known_literature,0,0
+113,10.697974,41.195891,84.6,4,,,,,real_other_band,3.0,not_detected,,24.43,unknown,0,0
+114,10.835469,41.485844,84.5,4,EmO,Ford M 31 259,,,real,2.0,detected,22.26,,known_SIMBAD,0,0
+115,10.57619,41.19769,84.5,4,,,,,real_other_band,3.0,not_detected,,24.52,unknown,1,0
+116,11.061822,41.205869,84.3,4,PN?,[MMD2006] 1376,,,real_other_band,2.0,detected,23.56,,known_SIMBAD,0,0
+117,10.657088,41.161224,84.2,4,,,,,cosmic,3.0,not_detected,,24.83,unknown,0,0
+118,10.318046,40.983022,83.9,4,HII,[AMB2011] HII 1167,,,real,3.0,detected,21.01,,known_SIMBAD,0,0
+119,11.156113,41.452712,83.6,4,EmO,MLA 1029,,,real,2.0,detected,21.11,,known_SIMBAD,0,0
+120,10.524204,41.105278,83.1,4,,,HII,1.2,real,2.0,detected,22.82,,known_literature,0,0
+121,11.467678,41.618876,83.1,4,,,PN,0.8,not_testable,2.0,not_covered,,,known_literature,0,0
+122,10.824493,41.205372,82.8,4,EmO,MLA 738,,,real_other_band,2.0,detected,22.59,,known_SIMBAD,0,0
+123,10.596692,41.210095,82.8,4,,,PN?,0.6,real_other_band,4.0,detected,23.21,,known_literature,1,0
+124,10.761492,41.312963,82.8,4,,,,,real_other_band,4.0,not_detected,,23.83,unknown,1,0
+125,10.53937,41.010806,82.6,4,HII,[AMB2011] HII 1537,,,real,3.0,detected,23.33,,known_SIMBAD,0,0
+126,10.380494,40.966404,82.6,4,,,,,undecided,3.0,detected,23.23,,known_literature,0,0
+127,10.961344,41.547685,82.1,4,EmO,[AMB2011] 292,,,real,2.0,detected,22.95,,known_SIMBAD,0,0
+128,11.044983,41.303884,81.9,4,PN,[SCM2012b] PN298,,,real,2.0,detected,22.6,,known_SIMBAD,0,0
+129,11.127433,41.62905,81.5,4,EmO,MLA 1008,,,real,2.0,detected,22.37,,known_SIMBAD,0,0
+130,10.754834,40.975827,81.3,4,EmO,[AMB2011] 234,,,real,3.0,detected,23.33,,known_SIMBAD,0,0
+131,11.021775,41.386066,81.1,4,EmO,MLA 916,,,real,4.0,detected,21.99,,known_SIMBAD,0,0
+132,10.936316,41.521735,81.1,4,EmO,MLA 847,,,real,4.0,detected,22.0,,known_SIMBAD,0,0
+133,11.411537,41.948135,81.0,4,HII,[AMB2011] HII 3646,,,not_testable,2.0,detected,24.06,,known_SIMBAD,0,0
+134,10.725851,41.298773,81.0,4,,,,,real_other_band,4.0,not_detected,,23.47,known_literature,1,0
+135,10.528395,41.071397,80.9,4,HII,[AMB2011] HII 1523,,,not_testable,1.0,detected,21.13,,known_SIMBAD,0,0
+136,11.29434,41.823866,80.3,4,PN?,[SCM2012b] HII214,,,real_other_band,2.0,detected,23.32,,known_SIMBAD,0,0
+137,10.92511,41.477439,79.7,4,EmO,Ford M 31 273,,,real,4.0,detected,22.76,,known_SIMBAD,0,0
+138,10.796334,41.506957,79.6,4,EmO,MLA 704,,,real,2.0,detected,19.19,,known_SIMBAD,0,0
+139,10.24502,40.862883,79.6,4,EmO,[AMB2011] 107,,,undecided,3.0,detected,22.64,,known_SIMBAD,0,0
+140,10.544957,41.17782,79.5,4,PN,Ford M 31 376,,,real,4.0,detected,22.9,,known_SIMBAD,0,0
+141,10.751269,41.319184,79.2,4,,,,,real_other_band,4.0,not_detected,,23.52,unknown,1,0
+142,10.587515,41.191116,79.0,4,,,,,undecided,4.0,not_covered,,,known_literature,1,1
+143,10.457894,41.132852,78.7,4,PN?,[MMD2006] 1530,,,undecided,3.0,detected,23.01,,known_SIMBAD,0,0
+144,11.358473,41.608713,78.4,4,PN,[SCM2012b] PN346,,,real_other_band,2.0,not_covered,,,known_SIMBAD,0,0
+145,11.154192,41.623891,78.1,4,PN?,[MMD2006] 2661,,,real,2.0,not_covered,,,known_SIMBAD,0,0
+146,11.407498,41.854808,78.0,4,PN,[SCM2012b] PN349,,,real,2.0,detected,22.53,,known_SIMBAD,0,0
+147,11.014914,41.154637,77.9,4,,,PN?,1.0,real_other_band,4.0,detected,23.4,,known_literature,0,0
+148,10.736087,41.289222,77.6,4,No*,M31N 2010-12c,,,real,2.0,not_detected,,22.93,known_SIMBAD,0,0
+149,10.596664,41.256277,77.6,4,,,,,real_other_band,2.0,not_detected,,23.78,unknown,1,0
+150,10.50977,41.256774,77.6,4,,,,,not_testable,1.0,not_detected,,24.21,unknown,0,0
+151,10.471986,41.155367,77.4,4,,,,,not_testable,2.0,not_detected,,24.41,unknown,0,0
+152,10.930042,41.339382,77.4,4,EmO,MLA 840,,,real,2.0,detected,19.99,,known_SIMBAD,0,0
+153,11.236053,41.696854,77.3,4,PN?,[MMD2006] 463,,,real,2.0,detected,23.93,,known_SIMBAD,0,0
+154,10.470537,41.154046,76.9,4,,,,,not_testable,2.0,not_detected,,24.44,unknown,0,0
+155,10.594674,41.164692,76.9,4,,,,,not_testable,1.0,not_detected,,24.18,unknown,0,0
+156,10.605883,41.21115,76.4,4,,,,,undecided,4.0,not_detected,,24.12,unknown,1,0
+157,10.654744,41.210531,76.2,4,,,,,not_testable,,not_detected,,24.37,unknown,1,0
+158,10.902223,41.550679,76.2,4,EmO,MLA 813,,,real,4.0,detected,22.31,,known_SIMBAD,0,0
+159,10.696083,41.255705,76.1,4,,,,,real_other_band,2.0,not_detected,,22.69,unknown,1,1
+160,10.820177,41.253962,76.0,4,EmO,MLA 733,,,real,4.0,detected,21.59,,known_SIMBAD,0,0
+161,10.731891,41.273286,76.0,4,PN,Ford M 31 570,,,real_other_band,3.0,detected,21.24,,known_SIMBAD,0,0
+162,11.116947,41.278588,75.6,4,EmO,[MMD2006] 1403,,,undecided,4.0,detected,23.51,,known_SIMBAD,0,0
+163,10.725125,40.831628,75.5,4,PN?,[MMD2006] 3238,,,undecided,3.0,detected,23.97,,known_SIMBAD,0,0
+164,10.823825,41.292406,75.4,4,,,,,real_other_band,4.0,not_detected,,24.77,unknown,1,0
+165,10.324724,40.827868,74.8,4,,,EmO,0.8,real,2.0,detected,22.49,,known_literature,0,0
+166,10.619359,41.203499,74.8,4,,,,,real_other_band,2.0,not_detected,,24.21,unknown,1,0
+167,10.986251,41.70032,74.7,4,PN,[SCM2012b] PN285,,,real,2.0,detected,23.06,,known_SIMBAD,0,0
+168,10.85092,41.497948,74.7,4,,,,,real,4.0,detected,22.41,,known_literature,0,0
+169,10.707608,41.335451,74.6,4,,,PN,1.2,real_other_band,4.0,detected,22.27,,known_literature,1,0
+170,10.745578,41.324189,74.5,4,,,,,real_other_band,4.0,not_detected,,23.48,unknown,1,0
+171,10.561438,41.241334,74.3,4,,,,,not_testable,1.0,not_detected,,24.01,unknown,0,0
+172,10.828053,41.473682,74.3,4,EmO,Ford M 31 257,,,real,2.0,detected,22.76,,known_SIMBAD,0,0
+173,10.44665,40.981791,74.2,4,,,,,real,5.0,not_detected,,24.83,unknown,0,0
+174,10.696498,41.302423,74.2,4,,,,,real,2.0,not_detected,,23.19,unknown,1,0
+175,10.669179,41.217808,73.1,4,,,EmO,0.8,real_other_band,2.0,detected,22.91,,known_literature,1,0
+176,10.632089,41.236597,72.6,4,,,,,cosmic,6.0,not_detected,,23.59,unknown,1,0
+177,10.45088,41.085696,72.5,4,,,,,real,2.0,not_detected,,24.4,unknown,0,0
+178,11.474125,41.892267,71.7,4,EmO,MLA 1209,,,real,2.0,detected,21.81,,known_SIMBAD,0,0
+179,10.616584,41.215706,71.7,4,,,,,not_testable,2.0,not_detected,,24.13,unknown,1,0
+180,10.623695,41.243863,71.5,4,,,,,real_other_band,4.0,not_detected,,23.63,unknown,1,0
+181,10.440138,41.116044,71.4,4,,,,,real,2.0,not_covered,,,unknown,0,0
+182,11.206688,41.634136,71.3,4,PN?,[MMD2006] 434,,,real_other_band,2.0,marginal,24.09,,known_SIMBAD,0,0
+183,11.47515,41.752574,70.7,3,PN?,[MMD2006] 507,,,real_other_band,2.0,detected,23.7,,known_SIMBAD,0,0
+184,10.923129,41.313465,70.7,4,EmO,[AMB2011] 282,,,real_other_band,2.0,detected,23.53,,known_SIMBAD,0,0
+185,11.097162,41.492459,70.6,4,PN,[SCM2012b] PN309,,,real,2.0,detected,22.62,,known_SIMBAD,0,0
+186,10.422671,40.834697,70.4,4,EmO,[AMB2011] 142,,,real,3.0,detected,22.71,,known_SIMBAD,0,0
+187,11.752782,42.31398,70.4,4,,,PN?,0.8,real_other_band,,detected,23.98,,known_literature,0,0
+188,10.620438,41.165997,70.1,4,,,PN,0.6,real_other_band,3.0,detected,23.41,,known_literature,0,1
+189,11.254115,41.930907,69.9,4,PN?,[MMD2006] 2588,,,not_testable,2.0,detected,23.75,,known_SIMBAD,0,0
+190,10.618778,41.196313,69.9,4,,,,,not_testable,1.0,not_detected,,24.48,unknown,0,0
+191,10.589998,40.937562,69.8,4,EmO,[AMB2011] 187,,,real,3.0,detected,22.35,,known_SIMBAD,0,0
+192,10.705011,41.362141,69.6,4,,,PN,0.4,real,2.0,detected,22.46,,known_literature,0,0
+193,10.39109,41.051421,69.5,4,,,,,real_other_band,,not_detected,,25.17,unknown,1,0
+194,10.685387,41.28294,69.4,4,,,,,real,6.0,not_detected,,22.15,unknown,1,0
+195,11.031257,41.663716,69.1,3,PN?,[MMD2006] 400,,,real,2.0,detected,23.53,,known_SIMBAD,0,0
+196,10.453491,41.137547,69.0,4,,,,,undecided,4.0,not_detected,,24.03,unknown,0,0
+197,10.617716,41.261943,68.9,4,,,,,real_other_band,4.0,not_detected,,23.2,unknown,1,0
+198,10.693584,40.810736,68.9,4,,,,,real,2.0,not_detected,,25.22,unknown,0,0
+199,10.47346,41.223282,68.8,3,PN,[MMD2006] 1128,,,real,2.0,detected,23.01,,known_SIMBAD,0,0
+200,11.195775,41.300158,68.6,3,PN?,[MMD2006] 3127,,,real_other_band,2.0,detected,22.69,,known_SIMBAD,0,0
+201,11.233228,41.762824,68.3,4,,,HII,0.8,not_testable,2.0,detected,23.86,,known_literature,1,0
+202,10.61908,41.215514,68.3,4,,,,,not_testable,2.0,not_detected,,23.79,unknown,1,0
+203,10.649603,41.277302,68.3,4,No*,M31N 2010-05a,,,not_testable,2.0,not_detected,,23.16,known_SIMBAD,0,0
+204,10.839098,41.290907,68.2,4,,,,,real_other_band,4.0,not_detected,,24.41,unknown,1,0
+205,10.551668,41.196314,68.2,4,,,,,undecided,3.0,not_detected,,24.6,unknown,0,0
+206,10.920018,41.265714,68.0,3,PN?,[MMD2006] 1387,,,real_other_band,2.0,detected,23.57,,known_SIMBAD,0,0
+207,10.431103,41.10339,68.0,4,,,,,real,2.0,not_detected,,24.84,unknown,0,0
+208,10.840303,41.376388,68.0,4,,,,,real_other_band,2.0,not_detected,,24.54,unknown,1,0
+209,11.67974,41.935563,67.9,3,,,,,real,2.0,not_detected,,25.04,unknown,0,0
+210,11.614032,42.141524,67.9,3,PN?,[SCM2012b] HII242,,,real_other_band,2.0,not_covered,,,known_SIMBAD,0,0
+211,10.465231,41.080173,67.8,4,PN?,[MMD2006] 1475,,,real,4.0,detected,22.85,,known_SIMBAD,0,0
+212,10.486527,41.103462,67.8,4,HII,[AMB2011] HII 1462,,,real,3.0,detected,21.41,,known_SIMBAD,0,0
+213,10.307144,40.981657,67.8,3,,,,,real,3.0,not_detected,,24.67,unknown,0,0
+214,11.088591,41.658171,67.4,4,EmO,MLA 973,,,real,2.0,detected,21.67,,known_SIMBAD,0,0
+215,11.666074,42.32785,67.4,4,PN?,[MMD2006] 2171,,,real_other_band,,not_covered,,,known_SIMBAD,0,0
+216,10.679933,41.220168,67.3,4,,,,,not_testable,2.0,not_detected,,24.08,unknown,1,0
+217,10.700289,41.194461,67.1,4,,,,,real,2.0,not_detected,,24.43,unknown,1,0
+218,10.68082,41.237201,66.9,4,,,,,real_other_band,4.0,not_detected,,22.92,unknown,1,0
+219,10.514137,41.209267,66.9,4,,,,,real,4.0,not_detected,,24.88,unknown,1,0
+220,10.643819,41.249103,66.8,4,,,,,real_other_band,4.0,not_detected,,22.92,unknown,1,0
+221,10.776688,41.320596,66.7,3,,,PN,0.4,real_other_band,4.0,detected,23.54,,known_literature,1,1
+222,10.642264,41.23514,66.5,4,,,,,real,2.0,not_detected,,23.31,unknown,1,0
+223,10.643944,41.154342,66.4,4,,,PN,0.5,real,3.0,detected,22.75,,known_literature,0,0
+224,10.560462,41.129521,66.3,3,,,,,not_testable,2.0,not_detected,,24.48,unknown,0,0
+225,11.135026,41.258284,66.2,3,EmO,MLA 1016,,,real_other_band,2.0,detected,23.01,,known_SIMBAD,0,0
+226,10.664389,41.316597,66.1,4,,,,,real_other_band,2.0,not_detected,,23.65,unknown,1,0
+227,10.202861,40.502946,66.1,3,,,,,real,2.0,not_detected,,24.7,unknown,0,0
+228,10.718966,41.265974,65.9,4,,,,,real_other_band,2.0,not_detected,,22.69,unknown,1,1
+229,10.500399,40.99544,65.8,4,,,,,cosmic,3.0,not_detected,,24.91,unknown,0,0
+230,10.722376,41.277157,65.8,4,,,,,real_other_band,2.0,not_detected,,22.88,unknown,1,0
+231,11.078589,41.501781,65.8,4,,,,,real,2.0,not_detected,,24.89,unknown,1,0
+232,10.74694,41.303967,65.8,4,No*,PNV J00425927+4118146,,,not_testable,2.0,not_detected,,23.72,known_SIMBAD,0,0
+233,10.685585,41.060752,65.7,4,,,,,cosmic,4.0,not_detected,,24.98,unknown,0,0
+234,10.687571,41.226776,65.7,4,,,,,undecided,4.0,not_detected,,23.15,unknown,1,0
+235,10.704955,41.431944,65.6,3,HII,[AMB2011] HII 1799,,,real,2.0,detected,21.43,,known_SIMBAD,0,0
+236,10.497271,41.121773,65.6,4,,,,,cosmic,4.0,not_covered,,,unknown,0,0
+237,10.206131,40.6205,65.4,3,EmO,MLA 270,,,real,3.0,detected,22.86,,known_SIMBAD,0,0
+238,10.743525,40.809948,65.3,3,,,,,real,2.0,not_detected,,24.45,unknown,0,0
+239,10.35001,41.050949,65.3,4,EmO,[AMB2011] 125,,,not_testable,2.0,detected,22.87,,known_SIMBAD,0,0
+240,11.648051,42.286429,65.3,4,PN?,[AMB2011] HII 3901,,,not_testable,,detected,22.95,,known_SIMBAD,0,0
+241,11.328516,41.80167,65.3,3,PN?,[MMD2006] 275,,,not_testable,2.0,detected,22.03,,known_SIMBAD,0,0
+242,10.664081,41.267013,65.3,4,,,,,real_other_band,4.0,not_detected,,22.69,known_literature,1,1
+243,10.763255,41.266757,65.2,4,,,,,real_other_band,2.0,not_detected,,23.77,unknown,1,1
+244,10.841759,41.293927,64.9,4,,,,,real_other_band,4.0,not_detected,,24.49,unknown,1,0
+245,10.727034,41.272829,64.9,4,,,,,real_other_band,2.0,not_detected,,22.8,unknown,1,0
+246,10.605339,41.083244,64.8,4,,,,,cosmic,3.0,not_detected,,24.68,unknown,0,0
+247,10.689466,41.248598,64.8,3,,,,,real_other_band,2.0,not_detected,,22.6,unknown,1,0
+248,10.749989,40.989443,64.8,3,,,,,real,3.0,not_detected,,24.22,unknown,0,0
+249,11.5617,41.871373,64.8,4,,,,,real,2.0,not_covered,,,unknown,0,0
+250,10.660594,41.235707,64.7,3,PN,2MASS J00423857+4114088,,,real_other_band,2.0,not_detected,,23.48,known_SIMBAD,0,0
+251,11.682892,41.969348,64.6,3,EmO,[AMB2011] 399,,,real,2.0,detected,23.14,,known_SIMBAD,0,0
+252,10.976567,41.392379,64.6,4,EmO,MLA 876,,,real,2.0,detected,21.08,,known_SIMBAD,0,0
+253,10.549271,41.08431,64.5,4,,,,,real_other_band,2.0,not_detected,,24.39,unknown,0,0
+254,10.331725,40.711974,64.3,3,,,,,not_testable,,not_detected,,24.92,unknown,0,0
+255,10.490141,40.970919,64.2,3,,,,,real_other_band,3.0,not_detected,,24.42,unknown,0,0
+256,10.464312,41.129215,64.2,3,,,,,real,3.0,not_detected,,24.31,unknown,0,0
+257,10.710044,41.262913,64.2,4,,,,,real_other_band,3.0,not_detected,,22.28,unknown,1,1
+258,10.289206,40.889174,64.1,3,,,,,real,3.0,not_detected,,25.21,unknown,0,0
+259,10.218952,40.554707,63.9,4,EmO,MLA 277,,,real,3.0,detected,22.94,,known_SIMBAD,0,0
+260,10.658744,41.200525,63.9,4,,,,,not_testable,1.0,not_detected,,24.26,unknown,1,0
+261,10.687283,41.314072,63.9,4,,,,,real,2.0,not_detected,,23.24,unknown,1,0
+262,10.713083,41.297702,63.7,4,,,,,real_other_band,2.0,not_detected,,21.56,unknown,1,0
+263,10.652166,41.257013,63.3,4,,,,,real_other_band,4.0,not_detected,,22.75,unknown,1,0
+264,11.577888,41.927399,63.3,3,,,,,real_other_band,2.0,not_detected,,25.65,unknown,0,0
+265,11.533744,41.849953,63.2,4,PN,MLA 1227,,,real,2.0,detected,22.26,,known_SIMBAD,0,0
+266,10.647947,40.841992,63.1,3,,,,,real_other_band,1.0,not_detected,,24.59,unknown,0,0
+267,10.67804,40.826983,63.0,3,,,,,real,3.0,detected,,,unknown,0,0
+268,10.684648,41.221836,63.0,4,,,,,real_other_band,2.0,not_detected,,22.6,unknown,1,0
+269,10.399511,41.144309,62.9,3,PN?,[MMD2006] 2785,,,undecided,3.0,detected,23.4,,known_SIMBAD,0,0
+270,10.648313,41.26571,62.9,3,,,,,real_other_band,4.0,not_detected,,23.01,unknown,1,0
+271,10.682092,41.315959,62.9,4,,,,,real_other_band,2.0,not_detected,,23.5,unknown,1,0
+272,11.039127,41.218269,62.8,4,EmO,MLA 929,,,real,2.0,detected,22.94,,known_SIMBAD,0,0
+273,10.232029,40.800721,62.8,3,EmO,MLA 284,,,real,3.0,detected,22.58,,known_SIMBAD,0,0
+274,11.530809,41.967045,62.7,3,,,,,real,2.0,not_detected,,24.83,unknown,0,0
+275,10.648207,41.264849,62.6,4,,,,,real_other_band,4.0,not_detected,,23.04,unknown,1,0
+276,10.456261,41.123808,62.6,3,,,,,real,3.0,not_detected,,23.51,unknown,0,0
+277,10.68081,41.218194,62.5,4,,,,,not_testable,2.0,not_detected,,24.05,unknown,1,0
+278,10.837089,41.297746,62.3,3,XB?,2E 157,,,real,6.0,detected,21.23,,known_SIMBAD,0,0
+279,11.471682,41.943816,62.2,3,,,,,real,2.0,not_detected,,25.6,non_PN,1,0
+280,10.254863,40.661501,62.2,3,,,,,real,2.0,not_detected,,24.96,unknown,0,0
+281,10.585149,41.256191,62.2,3,,,,,cosmic,4.0,not_detected,,23.62,unknown,1,1
+282,10.59624,41.102831,62.1,3,,,,,not_testable,1.0,not_covered,,,unknown,0,0
+283,10.765479,41.398317,62.0,4,HII,[AMB2011] HII 1952,,,real,2.0,detected,22.59,,known_SIMBAD,0,0
+284,11.228866,41.349725,61.9,3,,,,,real,2.0,not_detected,,24.8,unknown,0,0
+285,10.428613,40.76803,61.9,3,,,,,not_testable,,not_detected,,24.95,unknown,1,0
+286,11.68252,41.944337,61.6,3,EmO,[MMD2006] 143,,,not_testable,2.0,detected,24.16,,known_SIMBAD,0,0
+287,10.674038,41.283595,61.6,3,,,,,real_other_band,1.0,not_detected,,22.53,unknown,1,0
+288,11.521119,42.102019,61.5,4,,,,,real,2.0,not_covered,,,unknown,0,0
+289,10.417357,41.0174,61.4,3,PN,MLA 384,,,real_other_band,1.0,detected,22.49,,known_SIMBAD,0,0
+290,10.784792,41.246066,61.3,4,,,,,real_other_band,2.0,not_detected,,24.36,unknown,1,0
+291,10.760876,41.262882,61.2,4,,,,,real_other_band,2.0,not_detected,,23.89,unknown,1,0
+292,11.498754,41.906662,61.2,3,PN?,[MMD2006] 333,,,real_other_band,2.0,detected,23.08,,known_SIMBAD,0,0
+293,10.794239,41.365921,61.0,3,,,PN?,0.9,real_other_band,2.0,detected,23.52,,known_literature,1,0
+294,10.521489,40.754991,61.0,3,PN?,[MMD2006] 1886,,,not_testable,0.0,detected,23.54,,known_SIMBAD,0,0
+295,10.565493,41.241311,60.8,4,,,,,real_other_band,2.0,not_detected,,24.11,unknown,0,0
+296,10.769137,41.351003,60.8,4,,,,,real_other_band,2.0,not_detected,,22.18,unknown,0,0
+297,10.668171,41.236067,60.6,4,PN,Ford M 31 181,,,real_other_band,2.0,detected,22.05,,known_SIMBAD,0,0
+298,10.653823,41.324724,60.6,3,,,No*,0.5,real,2.0,not_detected,,23.7,non_PN,1,0
+299,10.66564,41.271425,60.6,3,,,,,real_other_band,6.0,not_detected,,22.67,known_literature,1,1
+300,10.223225,40.522783,60.5,3,,,,,real,3.0,not_detected,,25.02,unknown,0,0
+301,10.651714,41.316387,60.5,4,,,,,real_other_band,2.0,not_detected,,24.31,unknown,1,0
+302,10.408182,41.07155,60.4,4,PN?,[MMD2006] 1469,,,real,2.0,detected,23.3,,known_SIMBAD,0,0
+303,10.340666,40.909388,60.2,3,,,,,real,2.0,not_detected,,25.03,unknown,0,0
+304,11.222728,41.717881,60.1,4,PN?,[MMD2006] 472,,,real,2.0,detected,23.15,,known_SIMBAD,0,0
+305,10.59969,41.035988,60.1,4,,,,,not_testable,1.0,not_detected,,23.66,unknown,0,0
+306,10.228527,40.51324,60.0,3,,,,,not_testable,,not_detected,,25.25,unknown,0,0
+307,10.50149,40.868235,59.9,3,PN?,[MMD2006] 1821,,,real_other_band,1.0,detected,23.44,,known_SIMBAD,0,0
+308,10.769461,41.355424,59.9,3,,,,,real_other_band,4.0,not_detected,,22.45,unknown,1,0
+309,10.723307,41.178793,59.8,4,,,,,real_other_band,3.0,not_detected,,24.21,unknown,1,0
+310,10.413798,41.076041,59.7,4,,,,,real,2.0,not_detected,,24.83,unknown,0,0
+311,10.142707,40.466079,59.7,4,,,,,real,2.0,not_detected,,25.1,unknown,0,0
+312,10.488255,40.621229,59.6,3,,,,,cosmic,3.0,not_detected,,23.51,unknown,0,0
+313,10.115719,40.72656,59.6,3,,,,,real,3.0,not_detected,,24.77,unknown,0,0
+314,10.647183,41.216462,59.6,3,No*,M31N 2009-11e,,,real_other_band,4.0,not_detected,,24.06,known_SIMBAD,0,0
+315,11.313522,42.024103,59.5,3,,,,,real,2.0,not_detected,,25.89,unknown,0,0
+316,10.407736,40.657544,59.5,3,,,,,real,3.0,not_detected,,25.35,unknown,0,0
+317,9.975287,40.728217,59.4,3,,,,,real,3.0,not_detected,,25.13,unknown,0,0
+318,9.989887,40.72344,59.4,3,,,,,real,3.0,not_detected,,24.78,unknown,0,0
+319,11.083928,41.700748,59.4,4,PN?,[MMD2006] 408,,,real,2.0,detected,23.22,,known_SIMBAD,0,0
+320,10.661324,41.269419,58.9,3,,,,,real,4.0,not_detected,,22.86,unknown,1,1
+321,10.562977,41.102694,58.9,4,,,,,not_testable,2.0,not_detected,,24.12,unknown,0,0
+322,10.643947,41.23062,58.9,4,s?r,LGGS J004234.67+411350.0,,,not_testable,2.0,not_detected,,23.43,known_SIMBAD,0,0
+323,10.60332,41.229618,58.8,4,,,,,real_other_band,5.0,not_detected,,24.05,unknown,1,1
+324,10.734925,41.337758,58.8,4,,,,,real_other_band,4.0,not_detected,,23.45,unknown,1,0
+325,10.801791,41.281927,58.8,4,,,,,real_other_band,2.0,not_detected,,24.46,unknown,1,0
+326,10.720449,40.810153,58.7,3,,,,,real,2.0,not_detected,,25.19,unknown,0,0
+327,10.534776,41.125378,58.7,3,,,,,not_testable,1.0,not_detected,,23.72,unknown,0,0
+328,11.062935,41.258695,58.6,4,HII,[MMD2006] 1385,,,not_testable,2.0,detected,23.6,,known_SIMBAD,0,0
+329,10.671529,40.834162,58.6,3,,,,,real,3.0,not_detected,,24.83,unknown,0,0
+330,10.743851,41.39111,58.6,3,,,,,real_other_band,2.0,not_detected,,24.37,unknown,0,0
+331,11.684205,42.302647,58.5,4,PN?,[MMD2006] 2164,,,not_testable,,detected,24.05,,known_SIMBAD,0,0
+332,10.520636,41.044368,58.5,3,,,,,not_testable,1.0,not_detected,,21.51,unknown,0,0
+333,10.707158,41.247908,58.5,4,,,,,real_other_band,2.0,not_detected,,23.08,unknown,1,0
+334,10.577691,41.226308,58.4,4,,,,,not_testable,2.0,not_detected,,24.27,unknown,1,0
+335,11.6957,41.911393,58.3,4,,,,,real_other_band,,not_detected,,24.93,unknown,0,0
+336,10.670951,41.276866,58.2,3,,,,,real_other_band,6.0,not_detected,,22.94,unknown,1,0
+337,10.670508,41.25744,58.2,4,,,,,real,4.0,not_detected,,22.53,unknown,1,1
+338,10.708545,41.039053,58.1,4,EmO,MLA 604,,,undecided,3.0,detected,23.22,,known_SIMBAD,0,0
+339,10.53774,41.246053,58.1,4,,,,,not_testable,2.0,not_detected,,24.65,unknown,0,0
+340,10.577754,41.228547,57.9,3,,,,,not_testable,2.0,not_detected,,24.23,unknown,1,0
+341,10.625912,41.073136,57.9,4,,,,,not_testable,2.0,not_detected,,24.42,unknown,0,0
+342,10.431168,41.090401,57.7,3,,,,,not_testable,1.0,not_detected,,23.09,unknown,0,0
+343,11.698257,42.099172,57.6,3,,,,,real_other_band,2.0,not_detected,,25.81,unknown,0,0
+344,10.699645,41.329169,57.6,4,,,,,real_other_band,4.0,not_detected,,23.48,unknown,1,0
+345,10.675957,40.813498,57.6,3,,,,,real,3.0,not_detected,,24.43,unknown,0,0
+346,10.597131,41.238226,57.6,3,,,,,cosmic,4.0,not_detected,,23.79,unknown,1,0
+347,10.842233,41.306055,57.5,4,,,,,real_other_band,2.0,not_detected,,24.59,unknown,1,0
+348,10.081728,40.736095,57.4,3,,,,,real,3.0,detected,25.69,,unknown,0,0
+349,10.628185,41.281774,57.4,4,,,,,real_other_band,4.0,not_detected,,23.45,unknown,1,0
+350,10.697098,41.235504,57.4,4,,,,,real_other_band,1.0,not_detected,,23.61,unknown,1,1
+351,11.392992,41.525409,57.3,4,,,,,real,2.0,not_detected,,25.31,unknown,0,0
+352,10.717752,41.258573,57.2,3,,,,,real_other_band,4.0,not_detected,,23.18,unknown,1,1
+353,11.504005,41.654055,57.2,3,PN?,[MMD2006] 485,,,real_other_band,2.0,marginal,25.09,,known_SIMBAD,0,0
+354,11.051209,41.344506,57.1,3,EmO,MLA 944,,,real,2.0,detected,22.78,,known_SIMBAD,0,0
+355,9.968926,40.719423,57.1,3,,,,,real,3.0,not_detected,,25.43,unknown,0,0
+356,10.706316,40.815624,56.9,3,,,,,real,2.0,not_detected,,24.36,unknown,0,0
+357,10.367856,41.03324,56.9,3,,,,,not_testable,2.0,not_detected,,25.22,unknown,0,0
+358,10.194983,40.689437,56.9,3,EmO,MLA 264,,,real_other_band,0.0,detected,21.41,,known_SIMBAD,0,0
+359,10.800094,41.283282,56.8,4,,,,,real_other_band,2.0,not_detected,,24.55,unknown,1,0
+360,10.53776,41.17164,56.8,4,,,,,real,4.0,not_detected,,24.52,unknown,0,0
+361,10.439191,41.124755,56.8,4,,,,,not_testable,1.0,not_covered,,,unknown,0,0
+362,10.640015,41.216388,56.7,3,,,,,cosmic,4.0,not_detected,,23.9,unknown,0,0
+363,10.724922,41.330304,56.7,4,,,,,real_other_band,2.0,marginal,23.79,,known_literature,1,0
+364,11.030849,41.139677,56.7,3,EmO,[MMD2006] 1705,,,real_other_band,2.0,detected,24.46,,known_SIMBAD,0,0
+365,11.255404,41.960074,56.6,3,EmO,[AMB2011] 353,,,not_testable,2.0,detected,24.79,,known_SIMBAD,0,0
+366,10.679856,41.291811,56.6,4,,,,,real_other_band,1.0,not_detected,,22.58,unknown,1,0
+367,10.674519,41.178407,56.5,3,,,,,undecided,3.0,not_detected,,24.4,unknown,0,0
+368,10.391339,40.619239,56.4,4,,,,,cosmic,3.0,not_detected,,24.39,unknown,0,0
+369,10.63229,41.248914,56.4,4,,,,,real_other_band,4.0,not_detected,,23.5,unknown,1,1
+370,10.607298,41.134152,56.4,4,,,,,not_testable,,not_detected,,24.49,unknown,1,0
+371,10.913466,41.489343,56.3,4,,,,,real,2.0,not_covered,,,unknown,1,0
+372,10.905782,41.398373,56.3,3,HII,[AMB2011] HII 2287,,,real_other_band,2.0,detected,23.32,,known_SIMBAD,0,0
+373,10.420344,41.15493,56.3,3,,,,,real,3.0,not_detected,,23.39,unknown,0,0
+374,10.997031,41.363448,56.3,3,EmO,MLA 896,,,real,2.0,detected,21.6,,known_SIMBAD,0,0
+375,10.97961,41.185781,56.2,4,PN?,[MMD2006] 1367,,,real_other_band,,detected,23.17,,known_SIMBAD,0,0
+376,11.224689,41.568157,56.1,4,HII,[AMB2011] 349,,,real,2.0,detected,23.4,,known_SIMBAD,0,0
+377,10.391284,40.989932,56.0,4,,,,,real,2.0,not_detected,,24.97,unknown,1,0
+378,10.711301,41.269598,56.0,4,,,,,real,2.0,not_detected,,22.42,unknown,1,0
+379,10.465785,41.06796,56.0,3,,,,,not_testable,2.0,not_detected,,24.44,unknown,0,0
+380,10.66651,41.204426,55.9,3,,,,,not_testable,2.0,not_detected,,22.62,unknown,0,0
+381,11.371221,41.533514,55.8,3,,,,,real,2.0,not_detected,,24.15,unknown,0,0
+382,11.603138,41.943854,55.8,3,HII,[AMB2011] HII 3803,,,not_testable,2.0,detected,24.28,,known_SIMBAD,0,0
+383,10.814413,41.289325,55.8,4,,,,,real_other_band,4.0,not_detected,,24.51,unknown,1,0
+384,10.567794,41.114216,55.7,4,,,,,real,2.0,not_covered,,,known_literature,0,0
+385,10.375559,40.888746,55.7,3,,,,,real,2.0,not_detected,,24.29,unknown,0,0
+386,10.465016,41.076047,55.7,3,,,,,real_other_band,2.0,not_detected,,24.99,unknown,0,0
+387,10.868226,41.499251,55.6,3,HII,[AMB2011] HII 2173,,,not_testable,2.0,detected,23.13,,known_SIMBAD,0,0
+388,10.840952,41.30214,55.6,4,,,,,real_other_band,4.0,not_detected,,24.75,unknown,0,0
+389,10.681329,41.301253,55.6,4,,,,,real_other_band,4.0,not_detected,,23.18,unknown,1,0
+390,10.648105,41.204498,55.4,3,,,,,real_other_band,4.0,not_detected,,24.04,unknown,1,0
+391,10.619717,41.105783,55.4,4,EmO,MLA 522,,,real,2.0,detected,20.78,,known_SIMBAD,0,0
+392,10.804135,41.301647,55.4,3,,,,,real_other_band,2.0,not_detected,,24.47,unknown,1,0
+393,11.179952,41.846961,55.4,4,PN?,[MMD2006] 240,,,real_other_band,2.0,detected,23.79,,known_SIMBAD,0,0
+394,10.428612,41.098179,55.3,3,,,,,real,2.0,not_detected,,24.29,unknown,0,0
+395,10.759515,41.47087,55.3,3,PN,[SCM2012b] PN224,,,real_other_band,2.0,detected,23.2,,known_SIMBAD,0,0
+396,10.635002,41.264975,55.2,3,,,,,real_other_band,6.0,not_detected,,22.62,unknown,1,0
+397,10.371314,41.022191,55.2,3,,,,,not_testable,2.0,not_detected,,24.89,unknown,0,0
+398,10.726015,41.238148,55.1,3,PN,Ford M 31 476,,,real_other_band,2.0,detected,22.85,,known_SIMBAD,0,0
+399,10.602154,41.250019,55.1,4,,,,,real_other_band,2.0,not_detected,,23.11,unknown,1,0
+400,10.73502,41.239088,54.9,4,,,,,real_other_band,2.0,not_detected,,23.77,unknown,1,0
