@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the paper below."
+title: "pn-detector: planetary nebula detection in HST broad-band images"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ycanatilgan/pn-detector"
+authors:
+  - given-names: "Yiğit Can"
+    family-names: "Atılgan"
+  - given-names: "Aleyna"
+    family-names: "Demirci"
+  - given-names: "Nazım"
+    family-names: "Aksaker"
+  - given-names: "Ammar Abbas"
+    family-names: "Elmas"
+  - given-names: "Mehmet"
+    family-names: "Sarıgül"
+  - given-names: "Aysun"
+    family-names: "Akyüz"
+preferred-citation:
+  type: article
+  title: "Newly Identified Planetary Nebula Candidates in M31 using Deep-Learning Search of Hubble Space Telescope Images"
+  authors:
+    - given-names: "Yiğit Can"
+      family-names: "Atılgan"
+    - given-names: "Aleyna"
+      family-names: "Demirci"
+    - given-names: "Nazım"
+      family-names: "Aksaker"
+    - given-names: "Ammar Abbas"
+      family-names: "Elmas"
+    - given-names: "Mehmet"
+      family-names: "Sarıgül"
+    - given-names: "Aysun"
+      family-names: "Akyüz"
+  year: 2026
+  identifiers:
+    - type: other
+      value: "arXiv:2610.24554"
+  url: "https://arxiv.org/abs/2610.24554"
