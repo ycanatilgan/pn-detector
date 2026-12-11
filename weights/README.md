@@ -1,7 +1,8 @@
 # Weights
 
-The trained weights of the four members are distributed through Zenodo
-(**[DOI to be added]**). Place the files here:
+The trained weights of the four members are distributed through Zenodo,
+[doi:10.5281/zenodo.23435096](https://doi.org/10.5281/zenodo.23435096), together
+with the candidate list of the paper. Place the files here:
 
 ```
 weights/r50_3ch_percentile_c128.pth

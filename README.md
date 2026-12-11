@@ -8,7 +8,9 @@ Code and trained models for the search for planetary nebula (PN) candidates in t
 > [arXiv:2610.24554](https://arxiv.org/abs/2610.24554)
 
 The paper describes the data, the method and the results. This repository holds
-the code of each stage and the weights of the four detectors.
+the code of each stage. The weights of the four detectors and the candidate list
+of the paper are on Zenodo,
+[doi:10.5281/zenodo.23435096](https://doi.org/10.5281/zenodo.23435096).
 
 ## Contents
 
