@@ -1,0 +1,9 @@
+# Tested versions are listed in README.md.
+torch>=2.1
+torchvision>=0.16
+numpy
+pandas
+scipy
+astropy
+tqdm
+astroquery    # stage a1 and a2 only

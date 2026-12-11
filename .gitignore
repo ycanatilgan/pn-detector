@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Large data: mosaics, UV visits, patches. Not part of the repository.
+*.fits
+*.fits.gz
+*.npy
+data/patches/
+data/simbad_cache/
+
+# Weights are distributed through Zenodo, not git.
+*.pth
+*.pt
+weights/*
+!weights/README.md
+
+# Outputs of the pipeline
+runs/
+eval/
+survey/
+*.log
+
+# Editors and systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

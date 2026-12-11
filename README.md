@@ -1,0 +1,121 @@
+# PN candidates in M31 from HST broad-band images
+
+Code and trained models for the search for planetary nebula (PN) candidates in the
+*HST* PHAT and PHAST mosaics of M31 with an ensemble of Faster R-CNN detectors.
+
+> Atılgan et al., *Newly Identified Planetary Nebula Candidates in M31 using
+> Deep-Learning Search of Hubble Space Telescope Images*,
+> [arXiv:2610.24554](https://arxiv.org/abs/2610.24554)
+
+The paper describes the data, the method and the results. This repository holds
+the code of each stage and the weights of the four detectors.
+
+## Contents
+
+```
+pndet/                 library used by all stages
+  stretch.py           raw fluxes -> model input
+  geometry.py          crops, dihedral augmentation, label boxes
+  uv.py                UV visit index and resampling
+  mosaics.py           optical mosaics and 4-band windows
+  data.py              patch dataset, spatial split, balanced sampler
+  model.py             Faster R-CNN members, small anchors, partial supervision
+  sky.py, metrics.py   P@L over distinct sky objects
+  config.py            member configuration files
+configs/members/       the four ensemble members
+scripts/               the pipeline, stage by stage (see below)
+data/                  small input tables (see data/README.md)
+weights/               trained weights (from Zenodo, see weights/README.md)
+```
+
+## The ensemble
+
+| Member | Backbone (pre-training) | Input | Stretch | Crop |
+|---|---|---|---|---|
+| `r50_3ch_percentile_c128` | ResNet-50-FPN (COCO, whole detector) | F814W, mean, F475W | percentile | 128 px |
+| `swint_4band_percentile_c128` | Swin-T (ImageNet-1k, backbone only) | F814W, F475W, F336W, F275W | percentile | 128 px |
+| `swint_4band_asinh_c128` | Swin-T (ImageNet-1k, backbone only) | same | asinh | 128 px |
+| `swint_4band_percentile_c64` | Swin-T (ImageNet-1k, backbone only) | same | percentile | 64 px |
+
+All settings of a member are in `configs/members/*.json`; the keys are explained
+in `pndet/config.py`.
+
+The released weights were trained on all labeled data (Train, Val and Test) and
+are the models used for the survey. The validation and test results of the paper
+are for models with the same settings trained on the Train part only.
+
+## Pipeline
+
+Each stage is one script. The default paths assume the repository root as the
+working directory.
+
+| Stage | Script | Output |
+|---|---|---|
+| a1 | `scripts/a1_fetch_simbad.py` | SIMBAD objects in the footprint |
+| a2 | `scripts/a2_build_pn_master.py` | table of cataloged PNe with m5007 |
+| a3 | `scripts/a3_recenter_pne.py` | PN positions found on the HST image |
+| a4 | `scripts/a4_prepare_coordinates.py` | labeled positives and negatives |
+| b1 | `scripts/b1_build_uv_index.py` | footprints of the UV visit files |
+| b2 | `scripts/b2_extract_patches.py` | 4-band 512 px parent patch per source |
+| b3 | `scripts/b3_spatial_split.py` | balanced spatial Train/Val/Test split |
+| c | `scripts/c_train.py` | one trained member |
+| d | `scripts/d_evaluate.py` | P@L of a member on Val or Test windows |
+| e1 | `scripts/e1_survey_scan.py` | raw detections of all members over the mosaics |
+| e2 | `scripts/e2_build_catalog.py` | merged, ranked candidate list |
+
+### Run the released models on the survey
+
+```bash
+pip install -r requirements.txt
+export PN_MOSAIC_DIR=/path/to/mosaics
+python scripts/b1_build_uv_index.py --uv-dir /path/to/uv_visits
+python scripts/e1_survey_scan.py --checkpoints weights/*.pth --out survey
+python scripts/e2_build_catalog.py --scan survey --out survey/catalog
+```
+
+### Train and evaluate a member
+
+```bash
+python scripts/c_train.py --config configs/members/r50_3ch_percentile_c128.json --out runs/r50
+python scripts/d_evaluate.py --checkpoint runs/r50/last.pth --split Val --out eval/r50_val
+```
+
+Add `--all-data` to `c_train.py` to train on all labeled data, as for the
+released weights.
+
+## Input data
+
+- **Optical mosaics.** F475W and F814W from the combined mosaics `m31-all-part1`
+  to `part4` of the PHAST high-level science products
+  ([doi:10.17909/aa43-mt38](https://doi.org/10.17909/aa43-mt38)). The scripts
+  expect `Part{p}.fits` (F475W) and `F814_Part{p}_aligned_final.fits` (F814W
+  shifted onto the F475W pixel grid, as described in the paper).
+- **UV visits.** WFC3/UVIS F336W and F275W single-visit products of the Hubble
+  Advanced Products (MAST), in `<uv_dir>/F336W/` and `<uv_dir>/F275W/`.
+- **Catalogs.** SIMBAD (stage a1) and Merrett et al. (2006), VizieR
+  J/MNRAS/369/120 (stage a2).
+
+See `data/README.md` for the tables distributed with the repository.
+
+## Definitions
+
+- **Parent patch**: the stored 512 x 512 px image of one labeled source.
+- **Crop**: the 64 or 128 px training input cut from a parent patch.
+- **Window**: a 512 x 512 px image on which a trained model is run, either a
+  validation or test parent patch or a tile of the survey grid.
+- **P@L**: the fraction of known PNe among the first L distinct objects of a
+  ranked list (`pndet/metrics.py`).
+
+## Software
+
+Tested with Python 3.12, PyTorch 2.15, torchvision 0.29, NumPy 2.5, pandas 3.1,
+SciPy 1.18 and Astropy 8.0.
+
+## Citation
+
+If you use this code or the weights, please cite the paper
+([arXiv:2610.24554](https://arxiv.org/abs/2610.24554)).
+
+## License
+
+MIT, see `LICENSE`.
