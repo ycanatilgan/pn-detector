@@ -10,8 +10,8 @@ Code and trained models for the search for planetary nebula (PN) candidates in t
 > [arXiv:2610.24554](https://arxiv.org/abs/2610.24554)
 
 The paper describes the data, the method and the results. This repository holds
-the code of each stage, the trained weights of the four detectors and the
-candidate list of the paper. Each release is archived on Zenodo,
+the code of each stage, the trained weights of the four detectors, the weights
+of a second, UV-free ensemble (see below) and the candidate list of the paper. Each release is archived on Zenodo,
 [doi:10.5281/zenodo.25087405](https://doi.org/10.5281/zenodo.25087405).
 
 The weights are stored in parts below the GitHub file size limit. Join them once
@@ -33,15 +33,17 @@ pndet/                 library used by all stages
   model.py             Faster R-CNN members, small anchors, partial supervision
   sky.py, metrics.py   P@L over distinct sky objects
   config.py            member configuration files
-configs/members/       the four ensemble members
+configs/members/       the members of the two ensembles
 scripts/               the pipeline, stage by stage (see below)
 data/                  small input tables (see data/README.md)
-weights/               trained weights of the four members (see weights/README.md)
+weights/               trained weights of all members (see weights/README.md)
 candidates/            the 400 highest-ranked candidates of the paper
                        (table and HST cutouts, see candidates/README.txt)
 ```
 
-## The ensemble
+## The ensembles
+
+### Delivered ensemble (the paper)
 
 | Member | Backbone (pre-training) | Input | Stretch | Crop |
 |---|---|---|---|---|
@@ -56,6 +58,23 @@ in `pndet/config.py`.
 The released weights were trained on all labeled data (Train, Val and Test) and
 are the models used for the survey. The validation and test results of the paper
 are for models with the same settings trained on the Train part only.
+
+### UV-free ensemble
+
+| Member | Backbone (pre-training) | Input | Stretch | Crop | Trained on |
+|---|---|---|---|---|---|
+| `r50_3ch_percentile_c128` | ResNet-50-FPN (COCO, whole detector) | F814W, mean, F475W | percentile | 128 px | all labeled data |
+| `r50_3ch_percentile_c64` | ResNet-50-FPN (COCO, whole detector) | same | percentile | 64 px | all labeled data |
+| `swint_3ch_percentile_c128` | Swin-T (ImageNet-1k, backbone only) | same | percentile | 128 px | Train part |
+| `swint_3ch_percentile_c64` | Swin-T (ImageNet-1k, backbone only) | same | percentile | 64 px | Train part |
+
+None of these members reads the UV bands, so the ensemble runs on every window
+with optical data, including images without UV coverage or with UV inputs
+unlike those of the training data. Its members were chosen from models without
+UV input by the same selection rule as the delivered ensemble, applied to the
+M31 validation part. The first member is the same model as in the delivered
+ensemble. The two Swin-T members were trained on the Train part only, because no
+three-channel Swin-T model was trained on all labeled data.
 
 ## Pipeline
 
@@ -83,9 +102,24 @@ pip install -r requirements.txt
 python weights/join_weights.py
 export PN_MOSAIC_DIR=/path/to/mosaics
 python scripts/b1_build_uv_index.py --uv-dir /path/to/uv_visits
-python scripts/e1_survey_scan.py --checkpoints weights/*.pth --out survey
+python scripts/e1_survey_scan.py --out survey --checkpoints \
+    weights/r50_3ch_percentile_c128.pth weights/swint_4band_percentile_c128.pth \
+    weights/swint_4band_asinh_c128.pth weights/swint_4band_percentile_c64.pth
 python scripts/e2_build_catalog.py --scan survey --out survey/catalog
 ```
+
+For the UV-free ensemble, give its four checkpoints instead:
+
+```bash
+python scripts/e1_survey_scan.py --out survey_uvfree --checkpoints \
+    weights/r50_3ch_percentile_c128.pth weights/r50_3ch_percentile_c64.pth \
+    weights/swint_3ch_percentile_c128.pth weights/swint_3ch_percentile_c64.pth
+python scripts/e2_build_catalog.py --scan survey_uvfree --out survey_uvfree/catalog
+```
+
+All models expect optical images with 0.05 arcsec pixels, as in the PHAST mosaics.
+Images with another pixel scale should first be resampled to this scale with
+flux conservation.
 
 ### Train and evaluate a member
 

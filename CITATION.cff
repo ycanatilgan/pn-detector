@@ -2,15 +2,16 @@ cff-version: 1.2.0
 message: "If you use this software, please cite the paper below."
 title: "pn-detector: planetary nebula detection in HST broad-band images"
 type: software
-version: 1.0.0
+version: 1.1.0
 license: MIT
 doi: "10.5281/zenodo.25087405"
 repository-code: "https://github.com/ycanatilgan/pn-detector"
 abstract: >-
   Code, trained weights and candidate list of a search for planetary nebula
   candidates in the HST PHAT and PHAST mosaics of M31 with an ensemble of four
-  Faster R-CNN detectors. The code is under the MIT license; the weights and the
-  candidate list are under CC BY 4.0.
+  Faster R-CNN detectors, and the weights of a second ensemble of four detectors
+  that use the optical bands only. The code is under the MIT license; the weights
+  and the candidate list are under CC BY 4.0.
 keywords:
   - planetary nebulae
   - M31

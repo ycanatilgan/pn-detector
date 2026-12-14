@@ -1,4 +1,4 @@
-"""Join the weight parts into the four checkpoint files and check their MD5.
+"""Join the weight parts into the seven checkpoint files and check their MD5.
 
 GitHub does not accept files larger than 100 MB, so each checkpoint is stored
 as numbered parts (<name>.pth.part1, .part2, ...). Run once after cloning or
@@ -25,6 +25,10 @@ MD5 = {
     "swint_4band_percentile_c128.pth": "d23164001885cf8fb0d69235ca94d605",
     "swint_4band_asinh_c128.pth": "1a07478ea5b44cdad172f671c627dd51",
     "swint_4band_percentile_c64.pth": "fc583dc972e5a875ec3794c1b9a6adf6",
+    # UV-free ensemble (added in v1.1.0); r50_3ch_percentile_c128 above belongs to both ensembles
+    "r50_3ch_percentile_c64.pth": "46ac64a8657a336ac436bee0567e0cdb",
+    "swint_3ch_percentile_c128.pth": "f9bb8de40e8588194e61a76a0de586d0",
+    "swint_3ch_percentile_c64.pth": "7afa69cc17221ba0e870906f05139689",
 }
 
 

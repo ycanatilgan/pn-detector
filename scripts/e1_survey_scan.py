@@ -1,7 +1,11 @@
 """Stage e1: run all members over the mosaics and write their raw detections.
 
-    python scripts/e1_survey_scan.py --checkpoints weights/*.pth \
-        --mosaic-dir /path/to/mosaics --out survey/
+    python scripts/e1_survey_scan.py --checkpoints weights/r50_3ch_percentile_c128.pth \
+        weights/swint_4band_percentile_c128.pth weights/swint_4band_asinh_c128.pth \
+        weights/swint_4band_percentile_c64.pth --mosaic-dir /path/to/mosaics --out survey/
+
+The checkpoints given are the members of one ensemble (see README.md for the
+two released ensembles).
 
 Windows
 -------
@@ -19,7 +23,7 @@ Windows with less than 10% nonzero F814W pixels lie outside the footprint
 and are skipped. All members see the same 4-band window; each member
 derives its own input and stretch from it (`pndet.stretch.prepare_input`).
 Members that read UV run only on windows where both UV bands have data;
-the ResNet-50 member runs everywhere.
+members without UV input run everywhere.
 
 Detections with a score below 0.5 are dropped. Within a member, detections
 that overlap across windows are merged by non-maximum suppression at IoU 0.3.
